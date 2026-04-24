@@ -1,9 +1,9 @@
-
-<img align="left" width="1280" height="720" alt="data scientist" src="https://github.com/user-attachments/assets/d3fac0d4-0ac2-4d6a-9763-69cbbef94413" />
-
-
+<img align="left" width="1280" height="720" alt="data scientist" src="https://github.com/user-attachments/assets/d3fac0d4-0ac2-4d6a-9763-69cbbef94413" />                                                      
 <h1 align="center">Hi 👋, I'm Abhinandan Kumar</h1>
-<h3 align="center">A passionate frontend developI am a data-driven individual with a strong interest in uncovering insights and solving real-world problems through analytical thinking. I enjoy building and refining projects, continuously improving my approach through learning and practical experience. My work is driven by curiosity, precision, and a commitment to developing efficient and impactful solutions. Beyond technical work, I actively explore new ideas, expand my knowledge, and stay focused on consistent growth. Welcome to my GitHub profile.</h3>
+<h3 align="center">A passionate frontend developI am a data-driven individual with a strong interest in uncovering insights and solving real-world problems through analytical thinking. I enjoy building and refining projects, continuously improving my approach through learning and practical experience. My work is driven by curiosity, precision, and a commitment to developing efficient and impactful solutions. Beyond technical work, I actively explore new ideas, expand my knowledge, and stay focused on consistent growth. Welcome to my GitHub profile.er from India</h3>
+
+
+<img align="right" alt="Coding"  width="500" height="500" alt="104816402-097a5f80-5843-11eb-9d83-deadb3bb212c" src="https://github.com/user-attachments/assets/8d5ad11c-33dc-4bf2-8341-37e9c9d64cc2" />
 
 - 💬 Ask me about **Python, Data Science , SQL**
 
@@ -11,15 +11,10 @@
 
 - ⚡ Fun fact **My favorite challenge? Tackling stubborn datasets until they finally reveal the insights I’m looking for—no matter how long it takes.**
 
-<img align="right" alt="Coding"  width="400" height="500" alt="104816402-097a5f80-5843-11eb-9d83-deadb3bb212c" src="https://github.com/user-attachments/assets/8d5ad11c-33dc-4bf2-8341-37e9c9d64cc2" />
-
-
-
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/abhinandan-kumar-3821a4358/?skipredirect=true" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/abhinandan-kumar-3821a4358/?skipredirect=true" height="30" width="40" /></a>
-<a href="https://kaggle.com/https://www.kaggle.com/abhinandan67" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="https://www.kaggle.com/abhinandan67" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/abhinandan-kumar-3821a4358" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="abhinandan-kumar-3821a4358" height="30" width="40" /></a>
+<a href="https://kaggle.com/abhinandan67" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="abhinandan67" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
