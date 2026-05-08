@@ -1,6 +1,6 @@
 <img align="left" width="1280" height="720" alt="data scientist" src="https://github.com/user-attachments/assets/d3fac0d4-0ac2-4d6a-9763-69cbbef94413" />                                                      
 <h1 align="center">Hi 👋, I'm Abhinandan Kumar</h1>
-<h3 align="center">A passionate frontend developI am a data-driven individual with a strong interest in uncovering insights and solving real-world problems through analytical thinking. I enjoy building and refining projects, continuously improving my approach through learning and practical experience. My work is driven by curiosity, precision, and a commitment to developing efficient and impactful solutions. Beyond technical work, I actively explore new ideas, expand my knowledge, and stay focused on consistent growth. Welcome to my GitHub profile.er from India</h3>
+<h3 align="center">I am a data-driven individual with a strong interest in uncovering insights and solving real-world problems through analytical thinking. I enjoy building and refining projects, continuously improving my approach through learning and practical experience. My work is driven by curiosity, precision, and a commitment to developing efficient and impactful solutions. Beyond technical work, I actively explore new ideas, expand my knowledge, and stay focused on consistent growth. Welcome to my GitHub profile. </h3>
 
 
 <img align="right" alt="Coding"  width="500" height="500" alt="104816402-097a5f80-5843-11eb-9d83-deadb3bb212c" src="https://github.com/user-attachments/assets/8d5ad11c-33dc-4bf2-8341-37e9c9d64cc2" />
