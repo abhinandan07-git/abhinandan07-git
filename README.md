@@ -1,5 +1,5 @@
 <img align="left" width="1280" height="720" alt="data scientist" src="https://github.com/user-attachments/assets/d3fac0d4-0ac2-4d6a-9763-69cbbef94413" />                                                      
-<h1 align="center">Hi 👋, I'm Abhinandan Kumar</h1>
+<h1 align="center">Hi 👋, I'm Abhinandan </h1>
 <h3 align="center">I am a data-driven individual with a strong interest in uncovering insights and solving real-world problems through analytical thinking. I enjoy building and refining projects, continuously improving my approach through learning and practical experience. My work is driven by curiosity, precision, and a commitment to developing efficient and impactful solutions. Beyond technical work, I actively explore new ideas, expand my knowledge, and stay focused on consistent growth. Welcome to my GitHub profile. </h3>
 
 
